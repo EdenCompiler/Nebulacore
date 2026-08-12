@@ -1,0 +1,306 @@
+# Catálogo do NebulaCore
+@codigo = "pt-br"
+@nome = "Português (Brasil)"
+
+[menu]
+titulo = "NEBULACORE"
+subtitulo = "Shmup arcade de sobrevivência em C e SDL3"
+iniciar = "Pressione ENTER para iniciar"
+dificuldade = "Dificuldade"
+idioma = "Idioma"
+pt = "Português (Brasil)"
+en = "English"
+recorde = "Recorde"
+achievements = "Conquistas"
+creditos = "Créditos"
+ship = "Nave"
+item.start = "Iniciar Run"
+item.garage = "Garage"
+item.difficulty = "Dificuldade"
+item.language = "Idioma"
+item.records = "Recordes"
+item.achievements = "Conquistas"
+records.title = "Recordes de Piloto"
+achievements.title = "Medalhas de Serviço"
+garage.title = "Garage da Frota"
+garage.ships = "Naves"
+garage.ships_active = "[Naves]"
+garage.upgrades = "Hangar"
+garage.upgrades_active = "[Hangar]"
+garage.cost = "Custo"
+garage.selected = "Selecionada"
+garage.owned = "Adquirida"
+garage.maxed = "Aprimoramento no limite"
+garage.unlock_boss = "Derrote ~a para liberar esta nave"
+garage.locked = "BLOQUEADA"
+garage.unlock_with = "Derrote:"
+garage.hint = "ESQ/DIR troca aba  •  CIMA/BAIXO escolhe  •  ENTER compra/equipa"
+back = "ESC para voltar"
+locked = "BLOQUEADO"
+demo = "MODO DEMO"
+demo_hint = "Demo começa em ~d"
+troca_idioma = "Selecione Idioma e use ← / → ou L"
+troca_dificuldade = "Use ↑ / ↓ para mover | ENTER para confirmar"
+dica_1 = "Fragmentos azuis só voam até você após instalar o Feixe Trator"
+dica_2 = "As vidas por pontuação vêm a cada 40.000 pontos depois da primeira em 20.000"
+
+[menu.controles]
+titulo = "Controles"
+linha_1 = "WASD / setas para mover | Espaço ou Z para atirar"
+linha_2 = "Shift para esquiva | C/Ctrl para foco | X para Core Burst"
+linha_3 = "Enter para confirmar | Esc para sair"
+
+[hud]
+pontuacao = "Pontuação"
+vidas = "Vidas"
+hp = "Casco"
+carga = "Carga"
+setor = "Setor"
+onda = "Onda"
+desafio = "Desafio"
+chefe = "Chefe"
+final = "Chefe final"
+pronto = "PRONTO"
+tempo = "Tempo"
+combo = "Combo"
+graze = "Graze"
+escudo = "Escudo"
+esquiva = "Esquiva"
+nave = "Nave"
+
+[painel]
+melhoria = "Escolha uma melhoria"
+modulo = "Escolha um módulo especial"
+melhoria_dica = "Pressione 1, 2 ou 3"
+modulo_dica = "Pressione 1 ou 2"
+
+[mensagem]
+setor_onda = "Setor ~d · Onda ~d"
+desafio = "Setor ~d · Desafio de Combate"
+desafio_limpo = "Desafio concluído"
+chefe = "Setor ~d · Chefe"
+final = "NEBULA CORE"
+burst = "CORE BURST"
+vida_extra = "Vida extra adquirida"
+extend = "Vida por pontuação"
+bonus = "Bônus de fase +~d"
+conquista = "Conquista: ~a"
+abissal_sem_modulo = "Abissal: sem módulo especial neste chefe"
+garagem_bloqueado = "Derrote ~a para abrir esta nave no garage"
+garagem_sem_creditos = "Créditos insuficientes. Necessário: ~d"
+garagem_comprou_nave = "Nova nave adquirida: ~a"
+garagem_equipou = "Nave equipada: ~a"
+garagem_modulo_max = "Aprimoramento já está no máximo"
+garagem_modulo = "~a aprimorado para nível ~d"
+nova_nave = "Projeto liberado: ~a"
+konami = "CÓDIGO KONAMI · Frota total liberada"
+
+[pause]
+titulo = "PAUSADO"
+dica = "Pressione P para continuar"
+ajuda_1 = "O foco desacelera a nave e mostra a hitbox real para desviar e raspar projéteis"
+ajuda_2 = "O escudo absorve um impacto antes da perda de vida, e núcleos verdes recuperam escudo e Burst"
+
+[fim]
+titulo = "NÚCLEO DESTRUIDO"
+pontuacao = "Pontuação"
+recorde = "Recorde"
+melhor_combo = "Melhor combo"
+tempo = "Tempo"
+dificuldade = "Dificuldade"
+nave = "Nave"
+creditos = "Créditos de run"
+novo_recorde = "NOVO RECORDE"
+dica = "Pressione ENTER para reiniciar"
+
+[vitoria]
+titulo = "NEBULOSA PURIFICADA"
+dica = "ENTER para voltar ao menu"
+
+[boss]
+jelly = "Aurelia Prime, Soberana da Rede Rubra"
+vortex = "Kharvax, a Espinha do Vórtice"
+mae = "Matriarca Naeva, Ninhada do Véu"
+cristal = "Ilyon Coração Prismático"
+protocolo = "PX-77, Marechal da Extinção"
+final = "AION, o Núcleo da Nébula"
+
+[attack]
+jelly_1 = "Arma Biológica \"Tentáculos Rede Rubra\""
+jelly_2 = "Arma Biológica \"Ninhada de Halo Partido\""
+vortex_1 = "Arma Biológica \"Turbina de Espinhos Vórtice\""
+vortex_2 = "Arma Biológica \"Tração de Broca Retrátil\""
+mae_1 = "Arma de Ninhada \"Salva de Cápsulas de Ovos\""
+mae_2 = "Arma de Ninhada \"Berçário de Agulhas\""
+cristal_1 = "Arma de Rede Cristalina \"Emissor de Anéis Espelhados\""
+cristal_2 = "Arma de Rede Cristalina \"Casco de Estilhaços\""
+protocolo_1 = "Módulo de Combate \"Grade de Chuva de Retículas\""
+protocolo_2 = "Módulo de Combate \"Espelho de Armamento\""
+final_1 = "Módulo do Núcleo \"Bateria Semente Estelar\""
+final_2 = "Módulo de Gravidade \"Espiral Gráviton\""
+final_3 = "Módulo de Ninhada \"Liberação de Cápsulas Vigia\""
+final_4 = "Módulo de Defesa \"Halo Cataclísmico\""
+
+[dificuldade.easy]
+nome = "Fácil"
+desc = "Treino: 5 vidas, inimigos mais brandos, módulos especiais disponíveis."
+
+[dificuldade.normal]
+nome = "Normal"
+desc = "Padrão arcade: 3 vidas, pressão equilibrada, módulos especiais."
+
+[dificuldade.frenetico]
+nome = "Frenético"
+desc = "Padrões rápidos, inimigos agressivos, escudo reduzido."
+
+[dificuldade.abissal]
+nome = "Abissal"
+desc = "Extrema: 2 vidas, sem vida extra por chefe, sem escudo."
+
+[dificuldade.lunatic]
+nome = "Lunático"
+desc = "Sem dó: vida única, sem escudo, sem módulos especiais."
+
+[ship.core9]
+nome = "CORE-9 Nomad"
+desc = "Estrutura equilibrada. Base limpa para qualquer rota de upgrades."
+
+[ship.aster]
+nome = "Aster Runner"
+desc = "Chassi veloz de graze: foco mais móvel, esquiva longa e maior retorno por risco."
+
+[ship.bulwark]
+nome = "Bulwark RX"
+desc = "Plataforma de linha de frente: mais vida e escudo, porém menos ágil e mais lenta no gatilho."
+
+[ship.mantis]
+nome = "Mantis Rig"
+desc = "Nave de sucata viva: começa com Feixe Trator e rende mais créditos por run."
+
+[ship.prism]
+nome = "Prism-7"
+desc = "Plataforma de laser cristalino: já entra com Laser Contínuo, mas abre mão de proteção."
+
+[ship.nullspear]
+nome = "Null-Spear PX"
+desc = "Interceptor agressivo: começa com canhões duplos e crítico alto, em troca de segurança menor."
+
+[garage.upgrade.burst]
+nome = "Capacitor de Burst"
+desc = "Aumenta a carga inicial de Burst em toda run."
+
+[garage.upgrade.plating]
+nome = "Blindagem de Hangar"
+desc = "Adiciona cargas permanentes de escudo ao iniciar uma run."
+
+[garage.upgrade.salvage]
+nome = "Grade de Salvamento"
+desc = "Eleva o total de créditos recebidos ao fim de cada run."
+
+[garage.upgrade.overclock]
+nome = "Overclocker de Trilho"
+desc = "Melhora permanentemente a cadência de tiro inicial da frota."
+
+[upgrade.duplo]
+nome = "Canhão Duplo"
+desc = "Acrescenta dois projéteis frontais."
+
+[upgrade.spread]
+nome = "Spread Triplo"
+desc = "Abre seu disparo em leque."
+
+[upgrade.laser]
+nome = "Laser Contínuo"
+desc = "Substitui tiros por emissores de feixe perfurante."
+
+[upgrade.cadencia]
+nome = "Cadência +"
+desc = "Atira mais rápido."
+
+[upgrade.trator]
+nome = "Feixe Trator"
+desc = "Os coletáveis começam a voar até sua nave."
+
+[upgrade.critico]
+nome = "Dano Crítico"
+desc = "Aumenta a chance de dano triplo."
+
+[upgrade.plasma]
+nome = "Bomba de Plasma"
+desc = "Seus tiros explodem em área."
+
+[upgrade.autobusca]
+nome = "Autobusca"
+desc = "Lança mísseis teleguiados periodicamente."
+
+[upgrade.corrente]
+nome = "Corrente Elétrica"
+desc = "O dano se propaga para inimigos próximos."
+
+[upgrade.gelo]
+nome = "Campo de Gelo"
+desc = "Seus tiros desaceleram inimigos."
+
+[upgrade.espelho]
+nome = "Espelho de Plasma"
+desc = "Projéteis podem ricochetear nas bordas."
+
+[upgrade.sobrecarga]
+nome = "Núcleo Sobrecarga"
+desc = "Core Burst causa mais dano."
+
+[upgrade.lanca]
+nome = "Lança Gêmea"
+desc = "Seus tiros perfuram até 3 inimigos."
+
+[upgrade.minas]
+nome = "Minas Dispersas"
+desc = "Solta minas plasma periodicamente."
+
+[upgrade.gelolanca]
+nome = "Lança de Gelo"
+desc = "Tiros desaceleram inimigos por mais tempo."
+
+[upgrade.prisma]
+nome = "Núcleo Prisma"
+desc = "Ganha 1 vida e reforça sua reserva de escudo."
+
+[upgrade.singularidade]
+nome = "Motor de Singularidade"
+desc = "Core Burst carrega mais rápido e fica mais forte."
+
+[upgrade.fase]
+nome = "Fase Auxiliar"
+desc = "Mais velocidade e menos recarga de esquiva."
+
+[upgrade.ionica]
+nome = "Malha Iônica"
+desc = "Aumenta dano base e ritmo de tiro."
+
+[achievement.first_blood]
+nome = "Primeiro Sangue"
+desc = "Destrua seu primeiro alien."
+
+[achievement.sector_one]
+nome = "Rompendo o Setor"
+desc = "Derrote o chefe do primeiro setor."
+
+[achievement.combo_15]
+nome = "Piloto de Corrente"
+desc = "Alcance um combo de 15 abates."
+
+[achievement.collector]
+nome = "Colhedor de Núcleos"
+desc = "Colete 50 fragmentos em uma única run."
+
+[achievement.flawless_boss]
+nome = "Intocado"
+desc = "Derrote um chefe sem perder nenhuma vida."
+
+[achievement.clear_run]
+nome = "Nebulosa Expurgada"
+desc = "Conclua a run completa."
+
+[achievement.abyssal_clear]
+nome = "Sobrevivente do Abismo"
+desc = "Conclua o jogo no Abissal."

@@ -1,0 +1,306 @@
+# NebulaCore catalog
+@codigo = "en"
+@nome = "English"
+
+[menu]
+titulo = "NEBULACORE"
+subtitulo = "Arcade survival shmup in C and SDL3"
+iniciar = "Press ENTER to start"
+dificuldade = "Difficulty"
+idioma = "Language"
+pt = "Português (Brasil)"
+en = "English"
+recorde = "Best score"
+achievements = "Achievements"
+creditos = "Credits"
+ship = "Ship"
+item.start = "Start Run"
+item.garage = "Garage"
+item.difficulty = "Difficulty"
+item.language = "Language"
+item.records = "Records"
+item.achievements = "Achievements"
+records.title = "Pilot Records"
+achievements.title = "Service Medals"
+garage.title = "Fleet Garage"
+garage.ships = "Ships"
+garage.ships_active = "[Ships]"
+garage.upgrades = "Hangar"
+garage.upgrades_active = "[Hangar]"
+garage.cost = "Cost"
+garage.selected = "Selected"
+garage.owned = "Owned"
+garage.maxed = "Upgrade maxed"
+garage.unlock_boss = "Defeat ~a to unlock this ship"
+garage.locked = "LOCKED"
+garage.unlock_with = "Defeat:"
+garage.hint = "LEFT/RIGHT swap tab  •  UP/DOWN choose  •  ENTER buy/equip"
+back = "ESC to return"
+locked = "LOCKED"
+demo = "DEMO PLAY"
+demo_hint = "Demo starts in ~d"
+troca_idioma = "Highlight Language, then use ← / → or L"
+troca_dificuldade = "Use ↑ / ↓ to move | ENTER to confirm"
+dica_1 = "Blue shards only home in after you install the Tractor Beam"
+dica_2 = "Arcade extends arrive every 40,000 points after the first 20,000"
+
+[menu.controles]
+titulo = "Controls"
+linha_1 = "WASD / arrows to move | Space or Z to fire"
+linha_2 = "Shift to dodge | C/Ctrl to focus | X for Core Burst"
+linha_3 = "Enter to confirm | Esc to quit"
+
+[hud]
+pontuacao = "Score"
+vidas = "Lives"
+hp = "Hull"
+carga = "Charge"
+setor = "Sector"
+onda = "Wave"
+desafio = "Challenge"
+chefe = "Boss"
+final = "Final boss"
+pronto = "READY"
+tempo = "Time"
+combo = "Combo"
+graze = "Graze"
+escudo = "Shield"
+esquiva = "Dash"
+nave = "Ship"
+
+[painel]
+melhoria = "Choose an upgrade"
+modulo = "Choose a special module"
+melhoria_dica = "Press 1, 2 or 3"
+modulo_dica = "Press 1 or 2"
+
+[mensagem]
+setor_onda = "Sector ~d · Wave ~d"
+desafio = "Sector ~d · Challenge Gauntlet"
+desafio_limpo = "Challenge cleared"
+chefe = "Sector ~d · Boss"
+final = "NEBULA CORE"
+burst = "CORE BURST"
+vida_extra = "Extra life acquired"
+extend = "Score extend"
+bonus = "Stage bonus +~d"
+conquista = "Achievement: ~a"
+abissal_sem_modulo = "Abyssal: no special module after this boss"
+garagem_bloqueado = "Defeat ~a to open this ship in the garage"
+garagem_sem_creditos = "Not enough credits. Required: ~d"
+garagem_comprou_nave = "New ship acquired: ~a"
+garagem_equipou = "Ship equipped: ~a"
+garagem_modulo_max = "Upgrade is already maxed"
+garagem_modulo = "~a upgraded to level ~d"
+nova_nave = "New blueprint unlocked: ~a"
+konami = "KONAMI CODE · Full fleet unlocked"
+
+[pause]
+titulo = "PAUSED"
+dica = "Press P to continue"
+ajuda_1 = "Focus slows the ship and exposes the true hitbox for tight dodges and grazing"
+ajuda_2 = "The shield absorbs a hit before you lose a life, and green cores refill shield and Burst"
+
+[fim]
+titulo = "CORE DESTROYED"
+pontuacao = "Score"
+recorde = "Best score"
+melhor_combo = "Best combo"
+tempo = "Time"
+dificuldade = "Difficulty"
+nave = "Ship"
+creditos = "Run credits"
+novo_recorde = "NEW BEST SCORE"
+dica = "Press ENTER to restart"
+
+[vitoria]
+titulo = "NEBULA PURIFIED"
+dica = "ENTER to return to menu"
+
+[boss]
+jelly = "Aurelia Prime, Rose-Net Sovereign"
+vortex = "Kharvax, the Vortex Spine"
+mae = "Matriarch Naeva, Brood of the Veil"
+cristal = "Ilyon Prismheart"
+protocolo = "PX-77 Extinction Marshal"
+final = "AION, the Nebula Core"
+
+[attack]
+jelly_1 = "Bio-Weapon \"Rose Net Tendrils\""
+jelly_2 = "Bio-Weapon \"Split Halo Brood\""
+vortex_1 = "Bio-Weapon \"Vortex Spine Turbine\""
+vortex_2 = "Bio-Weapon \"Retractor Drill Pull\""
+mae_1 = "Brood Weapon \"Egg Rack Salvo\""
+mae_2 = "Brood Weapon \"Needle Nursery\""
+cristal_1 = "Lattice Weapon \"Mirror Ring Emitter\""
+cristal_2 = "Lattice Weapon \"Shard Shell\""
+protocolo_1 = "Combat Module \"Reticle Rain Grid\""
+protocolo_2 = "Combat Module \"Loadout Mirror\""
+final_1 = "Core Module \"Starseed Battery\""
+final_2 = "Gravity Module \"Graviton Spiral\""
+final_3 = "Brood Module \"Watcher Pod Release\""
+final_4 = "Defense Module \"Cataclysm Halo\""
+
+[dificuldade.easy]
+nome = "Easy"
+desc = "Training: 5 lives, softer foes, all modules available."
+
+[dificuldade.normal]
+nome = "Normal"
+desc = "Arcade standard: 3 lives, balanced pressure, modules available."
+
+[dificuldade.frenetico]
+nome = "Frenetic"
+desc = "Fast patterns, aggressive foes, reduced shield."
+
+[dificuldade.abissal]
+nome = "Abyssal"
+desc = "Extreme: 2 lives, no boss extends, no shield."
+
+[dificuldade.lunatic]
+nome = "Lunatic"
+desc = "Merciless: single life, no shield, no special modules."
+
+[ship.core9]
+nome = "CORE-9 Nomad"
+desc = "Balanced frame. A clean baseline for any upgrade route."
+
+[ship.aster]
+nome = "Aster Runner"
+desc = "High-graze chassis: faster focus movement, longer dodge, and stronger reward for risk."
+
+[ship.bulwark]
+nome = "Bulwark RX"
+desc = "Front-line platform: more life and shielding, but slower to move and slower to fire."
+
+[ship.mantis]
+nome = "Mantis Rig"
+desc = "Salvage hunter frame: starts with Tractor Beam and earns more credits per run."
+
+[ship.prism]
+nome = "Prism-7"
+desc = "Crystal laser platform: enters with Continuous Laser but gives up protection."
+
+[ship.nullspear]
+nome = "Null-Spear PX"
+desc = "Aggressive interceptor: starts with dual cannons and high crit, trading away safety."
+
+[garage.upgrade.burst]
+nome = "Burst Capacitor"
+desc = "Raises the starting Burst charge of every run."
+
+[garage.upgrade.plating]
+nome = "Hangar Plating"
+desc = "Adds permanent shield charges when a run begins."
+
+[garage.upgrade.salvage]
+nome = "Salvage Grid"
+desc = "Increases the total credits awarded at the end of each run."
+
+[garage.upgrade.overclock]
+nome = "Rail Overclocker"
+desc = "Permanently improves the fleet's starting fire rate."
+
+[upgrade.duplo]
+nome = "Dual Cannon"
+desc = "Adds two forward projectiles."
+
+[upgrade.spread]
+nome = "Triple Spread"
+desc = "Opens your shot into a fan."
+
+[upgrade.laser]
+nome = "Continuous Laser"
+desc = "Replaces shots with piercing beam emitters."
+
+[upgrade.cadencia]
+nome = "Fire Rate +"
+desc = "Shoot faster."
+
+[upgrade.trator]
+nome = "Tractor Beam"
+desc = "Collectibles start flying toward your ship."
+
+[upgrade.critico]
+nome = "Critical Damage"
+desc = "Raises the chance of triple damage."
+
+[upgrade.plasma]
+nome = "Plasma Bomb"
+desc = "Your shots explode in an area."
+
+[upgrade.autobusca]
+nome = "Autoseek"
+desc = "Launches homing missiles periodically."
+
+[upgrade.corrente]
+nome = "Electric Chain"
+desc = "Damage jumps to nearby enemies."
+
+[upgrade.gelo]
+nome = "Ice Field"
+desc = "Your shots slow enemies down."
+
+[upgrade.espelho]
+nome = "Plasma Mirror"
+desc = "Projectiles can bounce on screen edges."
+
+[upgrade.sobrecarga]
+nome = "Overcharged Core"
+desc = "Core Burst deals more damage."
+
+[upgrade.lanca]
+nome = "Twin Lance"
+desc = "Your shots pierce up to 3 enemies."
+
+[upgrade.minas]
+nome = "Scatter Mines"
+desc = "Drops plasma mines periodically."
+
+[upgrade.gelolanca]
+nome = "Frost Lance"
+desc = "Shots slow enemies for longer."
+
+[upgrade.prisma]
+nome = "Prism Core"
+desc = "Gain 1 life and strengthen your shield reserve."
+
+[upgrade.singularidade]
+nome = "Singularity Drive"
+desc = "Core Burst charges faster and hits harder."
+
+[upgrade.fase]
+nome = "Phase Assist"
+desc = "More speed and less dodge cooldown."
+
+[upgrade.ionica]
+nome = "Ionic Mesh"
+desc = "Boosts base damage and fire rhythm."
+
+[achievement.first_blood]
+nome = "First Blood"
+desc = "Destroy your first alien."
+
+[achievement.sector_one]
+nome = "Sector Breach"
+desc = "Defeat the first sector boss."
+
+[achievement.combo_15]
+nome = "Chain Pilot"
+desc = "Reach a 15-hit combo."
+
+[achievement.collector]
+nome = "Core Harvester"
+desc = "Collect 50 fragments in a single run."
+
+[achievement.flawless_boss]
+nome = "Untouched"
+desc = "Defeat a boss without losing a life."
+
+[achievement.clear_run]
+nome = "Nebula Purged"
+desc = "Clear the full run."
+
+[achievement.abyssal_clear]
+nome = "Abyss Survivor"
+desc = "Clear the game on Abyssal."
